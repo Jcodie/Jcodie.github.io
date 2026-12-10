@@ -1,0 +1,22 @@
+body, html {
+    height: 100%;
+    background-color: rgb(38, 38, 38);
+    color:white;
+}
+
+.navbar a {
+    color: white;
+}
+.navbar ul {
+    list-style: none;
+}
+.navbar li {
+    display: inline-block;
+    margin: 0 8px;
+}
+
+.hero-image{
+    height: 50%;
+    background-position: center;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(https://daily.jstor.org/wp-content/uploads/2017/06/untitled_basquiat_painting_1050x700.jpg);
+}
